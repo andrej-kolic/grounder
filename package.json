@@ -15,13 +15,13 @@
     "e2e": "pnpm build && pnpm --filter @grounder/e2e e2e",
     "eval:search": "pnpm --filter @grounder/eval eval:search",
     "eval:mode-lock": "pnpm --filter @grounder/eval eval:mode-lock",
-    "rules:fetch": "rulesync fetch andrej-kolic/playbook -f rules -t rulesync -p .rulesync",
-    "rules:generate": "rulesync generate -f rules -t claudecode,cursor",
-    "rules:install": "pnpm run rules:fetch && pnpm run rules:generate"
+    "rules:install": "rulesync install && rulesync generate -f rules -t claudecode,cursor",
+    "rules:outdated": "pnpm dlx github:andrej-kolic/playbook rules --check",
+    "rules:update": "rulesync install --update && rulesync generate -f rules -t claudecode,cursor"
   },
   "license": "MIT",
   "devDependencies": {
     "@biomejs/biome": "2.5.4",
-    "rulesync": "16.24.1"
+    "rulesync": "27.0.0"
   }
 }

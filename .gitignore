@@ -21,3 +21,6 @@ packages/vscode-extension/out/
 # Contain local settings
 *.code-workspace
 fixtures/dev-vault/
+
+# rulesync's fetched copy of the playbook rules; the generated ones are committed
+.rulesync/rules/.curated/
