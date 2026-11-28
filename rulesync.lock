@@ -3,27 +3,30 @@
   "sources": {
     "andrej-kolic/playbook": {
       "requestedRef": "main",
-      "resolvedRef": "d080e16e8a1510e4563119722278c39f730ff29f",
-      "resolvedAt": "2026-10-25T17:00:36.152Z",
+      "resolvedRef": "6dd1f804776d4cb803d96cab811505d2906b4fed",
+      "resolvedAt": "2026-11-28T18:16:19.184Z",
       "skills": {},
       "rules": {
         "concision": {
-          "integrity": "sha256-539f63141809233d5faa296dcc0a921cf5a18d7aeb54af5162fba1ab3d9ce1dd"
+          "integrity": "sha256-dab8a464c718d664af742090088a082c9525ec47c300b93131859d7feac7f110"
         },
         "conversation-style": {
           "integrity": "sha256-f5060960c8897b1d2334d3b0658106aff534caa123beb540b28fe4c2a10d0f85"
         },
+        "decisions": {
+          "integrity": "sha256-f13c9d8c0f080fbee39c55265062b7ebe01bb7ce474d23efe863d93767804287"
+        },
         "documentation": {
-          "integrity": "sha256-a86b03dfe9f196f65c56f697c195890be310ba6b80d10fa6db26a468d9c0188a"
+          "integrity": "sha256-9d1ced68c4f841ca5045b4e8fc815fdc29793c873ba4a237c13088f1ff62fe98"
         },
         "git": {
-          "integrity": "sha256-82e8404b586db20d5fe6907c8940f221232f73b7dc3f1776f0d1c6f7ef74b935"
+          "integrity": "sha256-e5d888bf2d07ce3c63272ca037e0992cac09cfa9361ca21b7f1687b4836c4e7e"
         },
         "jsdoc": {
           "integrity": "sha256-ea742976a8dee2b9f267e4b277a8818af14ac82e76906d9533286d7f017f5ec0"
         },
         "security": {
-          "integrity": "sha256-70883cecaed88aba5113b19ff79e1a4672fad237296be1e0ec1a0e52669b308e"
+          "integrity": "sha256-60a818406dffaf2da15b6f875bf3b4ad5ba400ab28fedde4c4d827e29b311de0"
         },
         "testing": {
           "integrity": "sha256-89f082c22c9add0a29228006029e23fcc981e492c0d9d1644d810488e1e5076f"
@@ -36,6 +39,7 @@
       "resolvedRuleNames": [
         "concision",
         "conversation-style",
+        "decisions",
         "documentation",
         "git",
         "jsdoc",
