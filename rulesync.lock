@@ -3,8 +3,8 @@
   "sources": {
     "andrej-kolic/playbook": {
       "requestedRef": "main",
-      "resolvedRef": "6dd1f804776d4cb803d96cab811505d2906b4fed",
-      "resolvedAt": "2026-11-28T18:16:19.184Z",
+      "resolvedRef": "816fd6f64559d1ce1e6eed3f1e089527bc91ad59",
+      "resolvedAt": "2026-11-28T21:27:23.359Z",
       "skills": {},
       "rules": {
         "concision": {
@@ -14,7 +14,7 @@
           "integrity": "sha256-f5060960c8897b1d2334d3b0658106aff534caa123beb540b28fe4c2a10d0f85"
         },
         "decisions": {
-          "integrity": "sha256-f13c9d8c0f080fbee39c55265062b7ebe01bb7ce474d23efe863d93767804287"
+          "integrity": "sha256-f806a426effef968095c89f60a7a69a0894c367582d0e33ab0f0f35da9656354"
         },
         "documentation": {
           "integrity": "sha256-9d1ced68c4f841ca5045b4e8fc815fdc29793c873ba4a237c13088f1ff62fe98"
