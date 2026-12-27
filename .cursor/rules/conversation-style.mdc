@@ -3,12 +3,12 @@ alwaysApply: true
 description: 'Conversation style: how a response is structured (opening, overview then details, closing).'
 ---
 
-<!-- playbook:conversation-style v9 (2026-10-23) — item leads state their point -->
+<!-- playbook:conversation-style v10 (2026-12-27) — code comments point to code-comments -->
 <!-- source: andrej-kolic/playbook .rulesync/rules/conversation-style.md; edits elsewhere are overwritten -->
 
 # Response Guidelines
 
-Applies to anything written for a reader: chat replies, PR and issue bodies, review comments, status reports, handoffs. README/docs prose, JSDoc comments, and commit messages have their own structure rules (`documentation`, `jsdoc`, `git`); generic code comments follow the project's own house style. This rule governs structure — what goes where. Length and wording, including lists, naming and pointers, are `concision`'s job.
+Applies to anything written for a reader: chat replies, PR and issue bodies, review comments, status reports, handoffs. README/docs prose, code comments, and commit messages have their own rules (`documentation`, `code-comments`, `git`). This rule governs structure — what goes where. Length and wording, including lists, naming and pointers, are `concision`'s job.
 
 Apply the structure below to substantive or explanatory output. Skip it for short factual answers, one-line confirmations, or plain tool-output reports — state those directly instead.
 

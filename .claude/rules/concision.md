@@ -1,9 +1,9 @@
-<!-- playbook:concision v12 (2026-11-28) — chat list items labelled a1, a2.1; plain-sentence test -->
+<!-- playbook:concision v13 (2026-12-27) — code-comments wins for code comments -->
 <!-- source: andrej-kolic/playbook .rulesync/rules/concision.md; edits elsewhere are overwritten -->
 
 # Concision
 
-Governs the length and wording of anything written — chat replies, PR and issue bodies, review comments, status reports, rules, READMEs, commit bodies, code comments. The sibling rules govern each artifact's structure (`conversation-style`, `documentation`, `jsdoc`, `git`); this one governs how long it may be and how it is worded.
+Governs the length and wording of anything written — chat replies, PR and issue bodies, review comments, status reports, rules, READMEs, commit bodies, code comments. The sibling rules govern each artifact's structure (`conversation-style`, `documentation`, `code-comments`, `git`); this one governs how long it may be and how it is worded. For code comments, `code-comments` wins where the two differ.
 
 The measure of success is the reader's time: the least time spent parsing what you wrote and checking that it is true. The reader must never have to decode a sentence or go looking for what it refers to. This holds for every reply, short ones included.
 

@@ -4,12 +4,12 @@ paths:
   - '**/CONTRIBUTING.md'
   - docs/**
 ---
-<!-- playbook:documentation v4 (2026-11-07) — loads for every README and CONTRIBUTING.md -->
+<!-- playbook:documentation v5 (2026-12-27) — points to code-comments -->
 <!-- source: andrej-kolic/playbook .rulesync/rules/documentation.md; edits elsewhere are overwritten -->
 
 # Documentation Conventions
 
-Governs prose in any README or `CONTRIBUTING.md`, and in `docs/` — not JSDoc/API comments (see the separate `jsdoc` rule) and not conversational responses (see `conversation-style`). Length and wording, plain language included, are `concision`'s job.
+Governs prose in any README or `CONTRIBUTING.md`, and in `docs/` — not code comments (see the separate `code-comments` rule) and not conversational responses (see `conversation-style`). Length and wording, plain language included, are `concision`'s job.
 
 Defer to this project's own written documentation conventions where they exist — a style guide, a `CONTRIBUTING.md` section, or explicit conventions stated in the repo. The mere presence of a `docs/` folder isn't itself a convention — use the rules below unless there's an actual written standard to follow.
 
